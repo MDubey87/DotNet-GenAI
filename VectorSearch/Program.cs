@@ -1,6 +1,5 @@
 ﻿using Microsoft.Extensions.AI;
 using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.VectorData;
 using Microsoft.SemanticKernel.Connectors.InMemory;
 using OpenAI;
 using System.ClientModel;
@@ -12,7 +11,7 @@ var options = new OpenAIClientOptions()
 {
     Endpoint = new Uri("https://models.github.ai/inference")
 };
-IChatClient client = new OpenAIClient(credentials, options).GetChatClient("openai/gpt-4.1-mini").AsIChatClient();
+//IChatClient client = new OpenAIClient(credentials, options).GetChatClient("openai/gpt-4.1-mini").AsIChatClient();
 
 IEmbeddingGenerator<string, Embedding<float>> embeddingGenerator = new OpenAIClient(credentials, options)
     .GetEmbeddingClient("text-embedding-3-small").AsIEmbeddingGenerator();

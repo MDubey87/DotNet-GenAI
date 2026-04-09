@@ -1,4 +1,11 @@
 <Solution>
+  <Folder Name="/RAG/">
+    <Project Path="ChatAppRag.Ollama/ChatAppRag.Ollama.csproj" />
+    <Project Path="ChatAppRag.Qdrant/ChatAppRag.Qdrant.AppHost/ChatAppRag.Qdrant.AppHost.csproj" />
+    <Project Path="ChatAppRag.Qdrant/ChatAppRag.Qdrant.ServiceDefaults/ChatAppRag.Qdrant.ServiceDefaults.csproj" />
+    <Project Path="ChatAppRag.Qdrant/ChatAppRag.Qdrant.Web/ChatAppRag.Qdrant.Web.csproj" />
+    <Project Path="ChatAppRag/ChatAppRag.csproj" />
+  </Folder>
   <Folder Name="/Section1-LLM/">
     <Project Path="FunctionCall/FunctionCall.csproj" Id="06523034-7269-41e2-b3ac-fa90081b32b8" />
     <Project Path="TextCompletion.Ollama/TextCompletion.Ollama.csproj" Id="c475fd80-72f1-4cea-a67f-23469f520c8b" />
