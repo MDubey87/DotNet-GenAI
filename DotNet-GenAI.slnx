@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Section1-LLM/">
+    <Project Path="FunctionCall/FunctionCall.csproj" Id="06523034-7269-41e2-b3ac-fa90081b32b8" />
+    <Project Path="TextCompletion.Ollama/TextCompletion.Ollama.csproj" Id="c475fd80-72f1-4cea-a67f-23469f520c8b" />
+    <Project Path="TextCompletion/TextCompletion.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/" />
+  <Folder Name="/Vectors/">
+    <Project Path="Embeddings/Embeddings.csproj" Id="9f784bdd-9453-4e96-99d3-73206f1c121f" />
+    <Project Path="VectorSearch.Ollama/VectorSearch.Ollama.csproj" Id="c2349a9b-a8a7-46af-afb4-b1efbcf1ab97" />
+    <Project Path="VectorSearch/VectorSearch.csproj" Id="6eca1e7a-0d41-44da-8e4d-f4d267d975c4" />
+  </Folder>
+</Solution>
