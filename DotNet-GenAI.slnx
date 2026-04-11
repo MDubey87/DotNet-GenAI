@@ -17,4 +17,9 @@
     <Project Path="VectorSearch.Ollama/VectorSearch.Ollama.csproj" Id="c2349a9b-a8a7-46af-afb4-b1efbcf1ab97" />
     <Project Path="VectorSearch/VectorSearch.csproj" Id="6eca1e7a-0d41-44da-8e4d-f4d267d975c4" />
   </Folder>
+  <Folder Name="/Vision/">
+    <Project Path="ImageAnalysis.Ollama/ImageAnalysis.Ollama.csproj" Id="b2bb53b8-d862-4a5a-b594-7636ff5df2a0" />
+    <Project Path="ImageAnalysis/ImageAnalysis.csproj" Id="64910128-4b07-4a27-ba62-8670bfb64119" />
+    <Project Path="TrafficCamAnalysis/TrafficCamAnalysis.csproj" Id="5a0de0a1-2aed-4ff2-82c1-98589f970754" />
+  </Folder>
 </Solution>
